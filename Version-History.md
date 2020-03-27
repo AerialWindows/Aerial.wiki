@@ -1,5 +1,3 @@
-# Version History
-
 ## [Beta v0.4.0](https://github.com/OrangeJedi/Aerial/releases/tag/v0.4.0-beta) - March 26, 2020
 
 * Display text on the screen saver

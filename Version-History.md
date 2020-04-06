@@ -1,3 +1,22 @@
+## [Beta v0.5.0](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.0-beta) - April 6, 2020
+
+* Video selection profiles
+  * Create groups of selected videos that you can easy switch between
+* Video cache ([#8](https://github.com/OrangeJedi/Aerial/issues/8))
+  * Videos are download to the cache in the background
+  * Choose what videos should be downloaded
+    * Selected Videos
+    * Videos saved in profiles
+    * On a per video basis
+* Dip to black transition between videos (same as the Apple TV)
+* Add your own videos
+  * Played in rotation with other videos
+  * Added by folder
+  * Can edit the name
+  * .mp4, .webm, and .ogv supported
+* Option to play videos on on the primary monitor
+* Videos will now play regardless of whether Apple's certificate is installed ([#5](https://github.com/OrangeJedi/Aerial/issues/5))
+
 ## [Beta v0.4.0](https://github.com/OrangeJedi/Aerial/releases/tag/v0.4.0-beta) - March 26, 2020
 
 * Display text on the screen saver

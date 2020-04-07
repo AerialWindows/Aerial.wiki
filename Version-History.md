@@ -1,3 +1,7 @@
+## [Beta v0.5.1](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.1-beta) - April 7, 2020
+
+* Fixes [#12](https://github.com/OrangeJedi/Aerial/issues/12) by allowing initialization of variables by version.
+
 ## [Beta v0.5.0](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.0-beta) - April 6, 2020
 
 * Video selection profiles

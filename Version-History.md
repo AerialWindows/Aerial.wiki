@@ -1,5 +1,12 @@
 ## [Beta v0.5.2](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.2-beta) - April 18, 2020
 
+* Adds [#24](https://github.com/OrangeJedi/Aerial/issues/24). You can now change the max width for displayed text.
+* Fixes [#25](https://github.com/OrangeJedi/Aerial/issues/25). The scrollbar on the video tab no longer goes out of bounds.
+* Updates the radio buttons on the text position selector to show that text has been added to a position
+* Various bug-fixes 
+
+## [Beta v0.5.2](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.2-beta) - April 18, 2020
+
 * Adds [#15](https://github.com/OrangeJedi/Aerial/issues/15). You can now change the cache location
 * Improves the fix for [#12](https://github.com/OrangeJedi/Aerial/issues/12)
 * Massive performance increases to address [#10](https://github.com/OrangeJedi/Aerial/issues/10)

@@ -1,4 +1,4 @@
-## [Beta v0.5.3](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.2-beta) - May 16, 2020
+## [Beta v0.5.3](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.3-beta) - May 16, 2020
 
 * Adds [#24](https://github.com/OrangeJedi/Aerial/issues/24). You can now change the max width for displayed text.
 * Fixes [#25](https://github.com/OrangeJedi/Aerial/issues/25). The scrollbar on the video tab no longer goes out of bounds.

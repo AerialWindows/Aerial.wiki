@@ -1,5 +1,5 @@
 ### Is aerial.scr a malicious program?
-It is a common mistake that a lot of browsers and antivirus programs mark downloaded .scr files from an unknown location as "dangerous and harmfull for you pc". This is just a false alarm. If after downloading the file your antivirus removes it because it thinks it's a malicious program, create an exception for it in [Windows Security](https://support.microsoft.com/en-us/help/4028485/windows-10-add-an-exclusion-to-windows-security).
+It is a common mistake that a lot of browsers and antivirus programs mark downloaded .scr files from an unknown location as "dangerous and harmfull for you pc". This is just a false alarm. If after downloading the file your antivirus removes it because it thinks it's a malicious program, create an exception for it in [Windows Security](https://support.microsoft.com/en-us/help/4028485/windows-10-add-an-exclusion-to-windows-security) or the antivirus program of your choice.
 
 ### Where is Aerial's default cache location?
 The default cache folder is located at `C:\Users\%Username%\AppData\Roaming\aerial\cache`
@@ -16,4 +16,4 @@ Sorry to hear that you want to remove Aerial from your machine. Removing Aerial 
 2. Delete the cache folder (Skip this step if you haven't changed the location of the cache folder).
 3. Delete the aerial folder stored under `C:\Users\%Username%\AppData\Roaming`.
 
-That's it! Aerial is removed. Feel free to create an issue for any problems that have occured to you and we will respond to help you.
+That's it! Aerial is removed. Feel free to create an [issue](https://github.com/OrangeJedi/Aerial/issues/new/choose) for any problems that have occured to you and we will respond to help you.

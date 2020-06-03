@@ -13,7 +13,7 @@ Create an [issue](https://github.com/OrangeJedi/Aerial/issues/new/choose) and ch
 ### How can I start Aerial in screensaver mode without waiting for it to turn on?
 If you want to map a keyboard shortcut, create an executable, etc. to run Aerial you can start it with the following command: `aerial.scr /s`. More information on command flags can be found [here](https://github.com/OrangeJedi/Aerial/wiki/Contributing-Guide#start-up-flags).
 
-### How to unistall Aerial from my PC?
+### How to uninstall Aerial from my PC?
 Sorry to hear that you want to remove Aerial from your machine. Removing Aerial is a very simple process. 
 1. Delete the folder of aerial you saved in your machine. 
 2. Delete the cache folder (Skip this step if you haven't changed the location of the cache folder).

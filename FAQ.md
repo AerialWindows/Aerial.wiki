@@ -10,6 +10,9 @@ Videos are not stored locally. They are downloaded and cached to your pc through
 ### I have a feature I would like for Aerial to have, how can I request it?
 Create an [issue](https://github.com/OrangeJedi/Aerial/issues/new/choose) and choose the enhancement template. We will respond to your request and hopefully help implement it. If you know a bit about coding, you can also fork the repository and implement it yourself. Create a pull request and we can look at merging in your code.
 
+### How can I start Aerial in screensaver mode without waiting for it to turn on?
+If you want to map a keyboard shortcut, create an executable, etc. to run Aerial you can start it with the following command: `aerial.scr /s`. More information on command flags can be found [here](https://github.com/OrangeJedi/Aerial/wiki/Contributing-Guide#start-up-flags).
+
 ### How to unistall Aerial from my PC?
 Sorry to hear that you want to remove Aerial from your machine. Removing Aerial is a very simple process. 
 1. Delete the folder of aerial you saved in your machine. 

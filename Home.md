@@ -1,4 +1,4 @@
-## Welcome to the Aerial wiki!
+## Welcome to the Aerial Wiki!
 
 ![surface_preview.gif](https://github.com/OrangeJedi/Aerial/blob/master/images/surface_preview.gif)
 

@@ -24,6 +24,8 @@ It should be pretty self-explanatory, but if you have any questions create an is
 
 To test the app, first make sure you have all the node modules installed by running `npm install` in the project directory. Then run `npm start /s` to launch the screen saver
 
+### Start Up Flags
+
 Because of the way Windows screen savers work Aerial will launch different windows based on the startup flag you give it.
 A list of all the built in flags detailed below
 
@@ -41,7 +43,7 @@ You can also use these additional flags for special options
 | /dt | Automatically opens the dev tools|
 | /nq | Prevents the app from quiting itself|
 
-#### Building Aerial
+### Building Aerial
 
 Want to build Aerial for yourself? First set up dev environment as detailed above. 
 Then run `npm run build-folder` to build the folder version or `npm run build-exe` to build the .exe file.

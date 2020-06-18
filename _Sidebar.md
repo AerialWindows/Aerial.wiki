@@ -1,20 +1,20 @@
-**[Home](https://github.com/OrangeJedi/Aerial/wiki)**
+### [Home](https://github.com/OrangeJedi/Aerial/wiki)
 
-**[Features & To Do List](https://github.com/OrangeJedi/Aerial/wiki/Features-&-To-Do-List)**
+### [Features & To Do List](https://github.com/OrangeJedi/Aerial/wiki/Features-&-To-Do-List)
 
-**[Setup Guide](https://github.com/OrangeJedi/Aerial/wiki/Setup-Guide)**
+### [Setup Guide](https://github.com/OrangeJedi/Aerial/wiki/Setup-Guide)
 
-**[Usage](https://github.com/OrangeJedi/Aerial/wiki)**
+### [Usage](https://github.com/OrangeJedi/Aerial/wiki)
 
-  > **[Manual](https://github.com/OrangeJedi/Aerial/wiki)**
+  > ### [Manual](https://github.com/OrangeJedi/Aerial/wiki)
 
-  > **[FAQ](https://github.com/OrangeJedi/Aerial/wiki/FAQ)**
+  > ### [FAQ](https://github.com/OrangeJedi/Aerial/wiki/FAQ)
 
-  > **[Tips & Tricks](https://github.com/OrangeJedi/Aerial/wiki/Tips-&-Tricks)**
+  > ### [Tips & Tricks](https://github.com/OrangeJedi/Aerial/wiki/Tips-&-Tricks)
 
-**[Contributing Guide](https://github.com/OrangeJedi/Aerial/wiki/Contributing-Guide)**
+### [Contributing Guide](https://github.com/OrangeJedi/Aerial/wiki/Contributing-Guide)
 
-**[Version History](https://github.com/OrangeJedi/Aerial/wiki/Version-History)**
+### [Version History](https://github.com/OrangeJedi/Aerial/wiki/Version-History)
 
 
 [comment]: <> (Usage always points to Wiki's Home page)

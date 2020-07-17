@@ -2,11 +2,10 @@
 ## [Features & To Do List](https://github.com/OrangeJedi/Aerial/wiki/Features-&-To-Do-List)
 ## [Setup Guide](https://github.com/OrangeJedi/Aerial/wiki/Setup-Guide)
 ## [Usage](https://github.com/OrangeJedi/Aerial/wiki)
-  - ### [Manual](https://github.com/OrangeJedi/Aerial/wiki)
+  - ### [Manual](https://github.com/OrangeJedi/Aerial/blob/master/documentation/Aerial%20for%20Windows%20-%20User%20Manual.pdf)
   - ### [FAQ](https://github.com/OrangeJedi/Aerial/wiki/FAQ)
   - ### [Tips & Tricks](https://github.com/OrangeJedi/Aerial/wiki/Tips-&-Tricks)
 ## [Contributing Guide](https://github.com/OrangeJedi/Aerial/wiki/Contributing-Guide)
 ## [Version History](https://github.com/OrangeJedi/Aerial/wiki/Version-History)
 
 [comment]: <> (Usage always points to Wiki's Home page)
-[comment]: <> (Manual points to Wiki's Home page, until the manual is completed and a page is created for it)

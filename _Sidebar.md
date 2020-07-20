@@ -5,6 +5,7 @@
   - ### [Manual](https://github.com/OrangeJedi/Aerial/blob/master/documentation/Aerial%20for%20Windows%20-%20User%20Manual.pdf)
   - ### [FAQ](https://github.com/OrangeJedi/Aerial/wiki/FAQ)
   - ### [Tips & Tricks](https://github.com/OrangeJedi/Aerial/wiki/Tips-&-Tricks)
+  - ### [Task Scheduler Workaround](https://github.com/OrangeJedi/Aerial/wiki/Task-Scheduler-Workaround)
 ## [Contributing Guide](https://github.com/OrangeJedi/Aerial/wiki/Contributing-Guide)
 ## [Version History](https://github.com/OrangeJedi/Aerial/wiki/Version-History)
 

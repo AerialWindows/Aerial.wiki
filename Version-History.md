@@ -1,3 +1,15 @@
+## [Beta v0.5.4](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.4-beta) - September 21, 2020
+
+* Added a new type for displaying text over a video: HTML.
+* The video cache now updates immediately. ([#49](https://github.com/OrangeJedi/Aerial/issues/49))
+* Videos now download to a temporary folder that is cleared on start up before before being added to the cache. ([#42](https://github.com/OrangeJedi/Aerial/issues/42)) This will prevent videos from being half-downloaded and also errors like [#39](https://github.com/OrangeJedi/Aerial/issues/39).
+* The cache location will not change if cancel is clicked when selecting a new location. ([#56](https://github.com/OrangeJedi/Aerial/issues/56))
+* Re-write of the logic to display the same video on each screen. ([#46](https://github.com/OrangeJedi/Aerial/issues/46))
+* Added a preview button to the config menu. ([#35](https://github.com/OrangeJedi/Aerial/issues/35))
+* Added refresh and reset buttons to the menu. The refresh button will cause Aerial to check all configured values on the next start up and the reset button will remove all configured values. Use if you are getting unidentifiable errors.
+* Various bug-fixes
+    * Fixed spelling error in video PoIs. ([#57](https://github.com/OrangeJedi/Aerial/issues/57))
+
 ## [Beta v0.5.3](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.3-beta) - May 16, 2020
 
 * Adds [#24](https://github.com/OrangeJedi/Aerial/issues/24). You can now change the max width for displayed text.

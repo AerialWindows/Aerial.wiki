@@ -19,7 +19,7 @@ Obviously this is huge problem, you don’t want your glorious screensaver to st
 6.	Click over to the “Actions” tab and then click the “New…” button. Use the “browse” button to find the location of the renamed aerial.exe file. Add a “/s” to the arguments box. Click “OK”.
 ![](https://raw.githubusercontent.com/OrangeJedi/Aerial/master/images/task_scheduler/TSnew_action.png)
 
-7.	Click on the “Conditions” tab. Check the box that says “Start the task only if the computer is idle for:” and set the dropdown next to it to however long you want your computer to wait to show Aerial. Uncheck the box that says “stop if the computer ceases to be idle” and set the “Wait for idle for” to “Do not wait”. Click “OK” to finish setting up the task.
+7.	Click on the “Conditions” tab. Check the box that says “Start the task only if the computer is idle for:” and set the dropdown next to it to however long you want your computer to wait to show Aerial. Uncheck the box that says “stop if the computer ceases to be idle” and set the “Wait for idle for” to “Do not wait”. Also uncheck the box that says "only run if the computer is connected to AC power." Click “OK” to finish setting up the task.
 
 ![](https://raw.githubusercontent.com/OrangeJedi/Aerial/master/images/task_scheduler/TSconditions.png)
 

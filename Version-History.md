@@ -1,3 +1,17 @@
+## [v1.0.0](https://github.com/OrangeJedi/Aerial/releases/tag/v1.0.0) - October 5, 2022
+* Aerial is now a stand-alone application. It installs itself, launches itself on bootup, and launches itself after the user is idle (See [#36](https://github.com/OrangeJedi/Aerial/issues/36), [#65](https://github.com/OrangeJedi/Aerial/issues/65), & [#80](https://github.com/OrangeJedi/Aerial/issues/80))
+* Aerial also now closes itself. You can choose whether to have it blank the screens or sleep the computer after a set time. (Default: dim the screen after 30 minutes and sleep the computer) (See also [#51](https://github.com/OrangeJedi/Aerial/issues/51))
+*  The new AppleTV videos have been added! Enjoy stunning view of the Grand Canyon, Iceland, Yosemite, and Patagonia.
+*  The types category for videos has been updated. Every video now has a category and the Aerial category has been split into Cityscapes and Landscapes
+* Aerial now has the option to lock the screen when it quits. Let your friends see your awesome screensaver without granting them access to your whole computer.
+* You can now launch Aerial by opening the app tray, right clicking on it, and selecting `Start Aerial`. (Not quite [#71](https://github.com/OrangeJedi/Aerial/issues/71), but it's close)
+* Aerial now very effectively hides the cursor when it's running. (See [#78](https://github.com/OrangeJedi/Aerial/issues/78) & [#96]((https://github.com/OrangeJedi/Aerial/issues/96)))
+* Updated logic for displaying on non-16:9 monitors. (See [#30](https://github.com/OrangeJedi/Aerial/issues/30)) Thanks to @Ivan0xFF for writing the code!
+* Added a start up message for first time users
+* Redid the video choosing logic to better support the same videos on all screens and not replaying videos across screens.
+* Upgraded all the behind the scenes dependencies
+* Various other bug-fixes and improvements
+
 ## [Beta v0.5.4](https://github.com/OrangeJedi/Aerial/releases/tag/v0.5.4-beta) - September 21, 2020
 
 * Added a new type for displaying text over a video: HTML.

@@ -1,10 +1,10 @@
 ## [v1.0.1](https://github.com/OrangeJedi/Aerial/releases/tag/v1.0.1) - October 7, 2022
 * Added a option in the tray menu to suspend Aerial. This makes it easy to turn off Aerial for a short period of time.
-* Fixed an issue where having opening a preview window would prevent the screensaver from closing later. (#100)
-* Fixed an issue where if Aerial was set to only play videos from a certain time of day it would crash. (#101)
+* Fixed an issue where having opening a preview window would prevent the screensaver from closing later. ([#100](https://github.com/OrangeJedi/Aerial/issues/100))
+* Fixed an issue where if Aerial was set to only play videos from a certain time of day it would crash. ([#101](https://github.com/OrangeJedi/Aerial/issues/101))
 * Fixed the logic to determine what time of day it was.
 * Fixed a massive video loading issue that would cause a crash if a low number of videos was selected.
-* Fixed an issue where Aerial would crash every time it opened after moving the cache location. (#74 & #90)
+* Fixed an issue where Aerial would crash every time it opened after moving the cache location. ([#74](https://github.com/OrangeJedi/Aerial/issues/74) & [#90](https://github.com/OrangeJedi/Aerial/issues/90))
 
 ## [v1.0.0](https://github.com/OrangeJedi/Aerial/releases/tag/v1.0.0) - October 5, 2022
 * Aerial is now a stand-alone application. It installs itself, launches itself on bootup, and launches itself after the user is idle (See [#36](https://github.com/OrangeJedi/Aerial/issues/36), [#65](https://github.com/OrangeJedi/Aerial/issues/65), & [#80](https://github.com/OrangeJedi/Aerial/issues/80))

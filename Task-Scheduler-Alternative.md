@@ -1,9 +1,9 @@
-When Aerial is started by Windows as a screensaver it often will studder, slow down, and use more computing power than it should, or does use when launching it from the command line or using the preview button. As far as we can tell, this is not a problem with Aerial, but a problem with Windows.
-Obviously this is huge problem, you don’t want your glorious screensaver to studder and look bad. The best way we have found to work around this problem is to use Window’s built in Task Scheduler to run Aerial. In most cases this should increase performance and prevent most frame stuttering.
-### How to set up Aerial to run via Task Scheduler
-1.	Download the latest version of Aerial from the releases page if you haven’t already. Once Aerial is downloaded, follow the install instructions but do not install the .scr file. Instead, rename aerial.scr to aerial.exe
+_In earlier versions of Aerial, back when it was launched by Window's screensaver service, there were massive performance issues on some computers. This workaround was an effective, but very manual, way to fix those performance issues. Now that those issues have been fixed this workaround is no longer needed, but it can still be used to run Aerial as an alternative to having it run in the system tray_
 
-2.	First you need to disable any screensavers your currently have set up. Have two screensavers try to run at the same time isn’t going to work. Do this by opening your screen saver settings and choosing the “(None)” option.
+### How to set up Aerial to run via Task Scheduler
+1.	Download the latest version of Aerial from the releases page if you haven’t already. Run the .exe to install it. When Aerial opens for the first time (or from the config menu) uncheck the box labeled `Auto launch from system tray`. This will stop Aerial from self launching the screensaver and disable the system tray.
+
+2.	Next you need to disable any screensavers your currently have set up. Have two screensavers try to run at the same time isn’t going to work. Do this by opening your screen saver settings and choosing the “(None)” option.
 
 ![](https://raw.githubusercontent.com/OrangeJedi/Aerial/master/images/task_scheduler/SSnone.png)
 

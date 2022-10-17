@@ -1,5 +1,6 @@
 ## Features
 * Cycles through randomly selected Apple TV videos
+* Auto launch on startup & launch the screensaver after a set time
 * Easily select only the video you want to play
   * Select by video type (aerial, space, and underwater)
   * Save various profiles of selected videos
@@ -20,6 +21,8 @@
     * Downloads videos in the background
     * Chose which video to download
 * Import your own videos
+* Lock the screen after running
+* Blank the screen or sleep the computer after a set time
 
 ## To-Do
 * Full Multi-Screen Support
@@ -29,7 +32,6 @@
   * Weather
   * Calendar and events?
 * More advanced video transitions
-* Video preview in Window's screensaver settings
 * Auto update
 
 ## Propose Enhancements

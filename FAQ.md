@@ -1,6 +1,3 @@
-### Is aerial.scr a malicious program?
-It is a common mistake that a lot of browsers and antivirus programs mark downloaded .scr files from an unknown location as "dangerous and harmfull for you pc". This is just a false alarm. If after downloading the file your antivirus removes it because it thinks it's a malicious program, create an exception for it in [Windows Security](https://support.microsoft.com/en-us/help/4028485/windows-10-add-an-exclusion-to-windows-security) or the antivirus program of your choice.
-
 ### Where is Aerial's default cache location?
 The default cache folder is located at `C:\Users\%Username%\AppData\Roaming\aerial\cache`
 
@@ -15,8 +12,11 @@ If you want to map a keyboard shortcut, create an executable, etc. to run Aerial
 
 ### How to uninstall Aerial from my PC?
 Sorry to hear that you want to remove Aerial from your machine. Removing Aerial is a very simple process. 
-1. Delete the folder of aerial you saved in your machine. 
+1. Run the uninstaller found in `C:\Users\%Username%\AppData\Local\Programs\aerial`.
 2. Delete the cache folder (Skip this step if you haven't changed the location of the cache folder).
-3. Delete the aerial folder stored under `C:\Users\%Username%\AppData\Roaming`.
+3. Delete the folder `aerial` found under `C:\Users\%Username%\AppData\Roaming`. _(This removes any extra settings or cached videos)_
 
 That's it! Aerial is removed. Feel free to create an [issue](https://github.com/OrangeJedi/Aerial/issues/new/choose) for any problems that have occured to you and we will respond to help you.
+
+### Is aerial.scr or aerial.exe a malicious program?
+It is a common mistake that a lot of browsers and antivirus programs mark downloaded .scr files from an unknown location as "dangerous and harmfull for you pc". This is a false alarm. If after downloading the file your antivirus removes it because it thinks it's a malicious program, create an exception for it in [Windows Security](https://support.microsoft.com/en-us/help/4028485/windows-10-add-an-exclusion-to-windows-security) or the antivirus program of your choice. If you still have security concerns you can browse all of Aerial's code in this repository and even compile it yourself.

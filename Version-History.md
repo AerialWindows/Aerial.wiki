@@ -1,3 +1,22 @@
+## [v1.1.0](https://github.com/OrangeJedi/Aerial/releases/tag/v1.1.0) - November 10, 2022
+* Added an update notifier
+    * Aerial will now send a push notification on startup if a new release is available
+    * A notification badge with a link to the GitHub releases page will also show in the config menu
+* Added a new (long-overdue) `About` tab 
+    * Contains about, versioning, and licensing information 
+* Added automatic sunrise & sunset times based on GPS coordinates (see [#61](https://github.com/OrangeJedi/Aerial/issues/61))
+    * This setting can be found under the new `Time & Location` tab in the menu. It must be set manually  
+* Added a new text type, `Astronomy`
+    * Display the sunrise/sunset or moonrise/moonset time on your screensaver! 
+* Added enhanced suspend features
+    * Use the tray menu to temporarly suspend Aerial for 1 or 3 hours. Useful for when you don't need your gorgeous screensaver to run every few minutes. (See [#114](https://github.com/OrangeJedi/Aerial/issues/114))
+* Fixed misc development issues
+* Fixed [#110](https://github.com/OrangeJedi/Aerial/issues/110) - video not playing on multiscreen. A big thanks to @Alexyoe for finding and fixing this bug!
+    * If you were having troubles, check the `Alternate Render Method` setting under the `Multiscreen` menu
+    * This fix also adds a custom FPS setting when enabled
+* Fixed [#116](https://github.com/OrangeJedi/Aerial/issues/116) - cannot read undefined error
+* Made multiple repairs related to custom videos
+
 ## [v1.0.2](https://github.com/OrangeJedi/Aerial/releases/tag/v1.0.2) - October 17, 2022
 * Fixed a bug where Aerial would re-start after sleeping the computer (fixes [#105](https://github.com/OrangeJedi/Aerial/issues/105))
 * Shrunk installer size

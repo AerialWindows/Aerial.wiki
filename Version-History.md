@@ -1,3 +1,31 @@
+## [v1.2.0](https://github.com/OrangeJedi/Aerial/releases/tag/v1.2.0) - March 9, 2023
+* Multi-line text (https://github.com/OrangeJedi/Aerial/issues/26)
+    * Text can now be displayed on up to 4 lines
+    * Customize each line's type and font
+* Multi-monitor text (https://github.com/OrangeJedi/Aerial/issues/112)
+    * Choose which monitor a line can be displayed on
+* Random/moving text locations (https://github.com/OrangeJedi/Aerial/issues/124)
+* Video Transitions
+    * Dissolve, fade, wipe, circle, and more!
+    * Customize the speed
+    * Randomize the type and direction of the transition
+* Improvements to starting and closing Aerial
+    * A keyboard shortcut to start the screensaver (https://github.com/OrangeJedi/Aerial/issues/71)
+    * Aerial will not run when the computer is sleeping or locked
+    * Aerial will automatically close itself when your computer locks or unlocks
+    * You can now set a Aerial not lock your computer if you wake it up immediacy after it starts
+    * You can now configure Aerial to not run on battery power
+* New Icon (congratulations to @TheFreshPrins for wining our vote!)
+* New display category: images
+* Stretch or crop option for special screen sizes (https://github.com/OrangeJedi/Aerial/issues/119)
+* Font selector now shows all the fonts when empty (https://github.com/OrangeJedi/Aerial/issues/45)
+* Fixed two issues where a popup was showing on startup for some users (https://github.com/OrangeJedi/Aerial/issues/131 and https://github.com/OrangeJedi/Aerial/issues/132)
+* Increased video loading performance
+* You can now customize the video skip key
+* Added a button to access the config files
+* Smoothed out the config menu
+* Updated dependencies
+
 ## [v1.1.0](https://github.com/OrangeJedi/Aerial/releases/tag/v1.1.0) - November 10, 2022
 * Added an update notifier
     * Aerial will now send a push notification on startup if a new release is available

@@ -1,3 +1,15 @@
+## [v1.2.1](https://github.com/OrangeJedi/Aerial/releases/tag/v1.2.1) - June 6, 2023
+* H.265 Video Support [#17](https://github.com/OrangeJedi/Aerial/issues/17)
+    * Aerial now supports Apple's H.265 videos in both 1080p (for lower file sizes) and 4K
+* There are now two ways to have Aerial avoid launching when playing other videos: [#114](https://github.com/OrangeJedi/Aerial/issues/114)
+    * Use `aerial.scr` to install using the system screensaver API (There is a possibility you will encounter high CPU usage and low performance and some app features, like launching with a global shortcut won't work.)
+    * Or configure Aerial to run as an administrator
+* Minor bug fixes
+    * Random text position works [#138](https://github.com/OrangeJedi/Aerial/issues/138)
+    * Start after time can be set to 0 [#136](https://github.com/OrangeJedi/Aerial/issues/136) 
+    * `.scr` file works properly [#149](https://github.com/OrangeJedi/Aerial/issues/149)
+    * Temp folder in video cache won't cause errors
+
 ## [v1.2.0](https://github.com/OrangeJedi/Aerial/releases/tag/v1.2.0) - March 9, 2023
 * Multi-line text (see [#26](https://github.com/OrangeJedi/Aerial/issues/26))
     * Text can now be displayed on up to 4 lines

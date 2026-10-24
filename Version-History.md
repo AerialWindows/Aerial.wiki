@@ -1,3 +1,23 @@
+## [v1.3.0](https://github.com/OrangeJedi/Aerial/releases/tag/v1.3.0) - October 23, 2026
+* The new videos are added (#179)
+  * This induces Monument Valley, Redwoods, Sonoma, Superbloom, Sequoia, India, and Tahoe
+  * It also includes support for the 4K240fps format (all videos)
+* Huge upgrade to the video player (too many issues to count)
+  * Should fix most stuttering, not playing, and lag issues
+  * Support to down convert to 1080p30 for compatibility
+* The playback slider now lets you go down to 1/10th speed so you can watch those 240fps video for hours and hours and hours
+* Aerial won't start when playing media (#202, #180, #166, #161)
+* All videos have day, night, and twilight tags (#102)
+* Now built for ARM64 (#209)
+* Fixed random JS errors (#143 & others)
+* Data and time localized (#176)
+* Better font selection ( #211, #199 shoutout to @AyyyV)
+* Option to disable mouse waking ( #181, #182, shoutout to @PL7963)
+* Cycle videos back the the arrow keys (#196 , shoutout to @JSuttHoops)
+* Better uninstall (#152)
+* Upgraded Electron version and other app dependencies
+* Many other bugs (#148, #155, #155, #171, #208, and more)
+
 ## [v1.2.1](https://github.com/OrangeJedi/Aerial/releases/tag/v1.2.1) - June 6, 2023
 * H.265 Video Support [#17](https://github.com/OrangeJedi/Aerial/issues/17)
     * Aerial now supports Apple's H.265 videos in both 1080p (for lower file sizes) and 4K

@@ -52,6 +52,21 @@ All flags work with both the compiled .exe and the npm cml:
 Want to build Aerial for yourself? First set up dev environment as detailed above. 
 Then run `npm run build` to build the installer. It will be placed in `/dist` in the project directory.
 
+## Publishing a release
+
+Push a semantic version tag on the commit to release, for example:
+
+```sh
+git tag v1.4.0
+git push origin v1.4.0
+```
+
+The Release GitHub Actions workflow installs locked dependencies, sets the application version from the tag (`v1.4.0` becomes `1.4.0`), runs the tests, and builds the configured Windows x64 and ARM64 NSIS installer. It uploads the installer and any generated update metadata to a draft, then publishes it once all uploads succeed. Version changes happen only in the build checkout; you do not need to update `package.json` before tagging. Tags without the `v` prefix also work. Tags such as `v1.4.0-beta.1` publish a prerelease.
+
+Release notes use GitHub's automatically generated list of merged PRs, contributors, and changelog since the previous release. Use descriptive PR titles so the generated notes are useful. No additional repository secret is needed: publishing uses the workflow's `GITHUB_TOKEN` with `contents: write` permission.
+
+If uploading fails, rerun the workflow to finish the existing draft. The workflow refuses to overwrite a published release. The tagged commit must contain the workflow; existing tags do not trigger it retroactively.
+
 ## FAQ
 
 >What do you need help with right now?

@@ -1,3 +1,19 @@
+## [v1.4.0](https://github.com/OrangeJedi/Aerial/releases/tag/v1.4.0) - October 26, 2026
+* Added an Auto-updater, Aerial will automatically download new versions
+* Updated points of interest
+* If transitions are used, the first video fades in over the desktop
+* Prevents the start menu from appearing over Aerial (#106)
+* Improved idle detection for video games
+* Desktop is always hidden before locking (#169)
+* Added option to delay between screen blanking and sleeping (#174, thanks @JSuttHoops)
+* Arial only alerts on new version (#219, thanks @JSuttHoops)
+* All video audio is now muted (#159) - check this
+* Fixed error on quit (#223)
+* Fixed video preview in settings (#203)
+* Improved multi-monitor video selection
+* Automatic release publishing
+* Other bugs fixes and dependencies updates (#223)
+
 ## [v1.3.0](https://github.com/OrangeJedi/Aerial/releases/tag/v1.3.0) - October 23, 2026
 * The new videos are added (#179)
   * This induces Monument Valley, Redwoods, Sonoma, Superbloom, Sequoia, India, and Tahoe
